@@ -44,7 +44,3 @@ The three medians are calculated on valid values from the de-duplicated table ac
 - `outputs/`: result summaries, tables, score data, and the dataset fingerprint.
 - `docs/`: the executive memo, KPI tree, data dictionary, chart specification, and findings.
 - `agent/`: the grounding specification and baseline/verification records for the catalog investment assistant.
-
-## AI help
-
-Gemini helped verify and assemble the scripts in `code/`, regenerate and cross-check the files in `outputs/`, and prepare this README and the text files in `docs/` and `agent/`. Every number in `docs/` and `agent/` was checked against the generated `outputs/` files.
